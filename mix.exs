@@ -4,7 +4,7 @@ defmodule Xpeg.MixProject do
   def project do
     [
       app: :xpeg,
-      version: "0.10.0",
+      version: "0.11.0",
       description: "Native Elixir PEG (Parsing Expression Grammars) string matching library",
       elixir: "~> 1.10",
       start_permanent: Mix.env() == :prod,
@@ -36,7 +36,7 @@ defmodule Xpeg.MixProject do
 
   defp deps do
     [
-      {:ex_doc, "~> 0.14", only: [:dev], runtime: false}
+      {:ex_doc, "~> 0.38", only: [:dev], runtime: false}
       # {:exprof, "~> 0.2.0", only: [:dev, :test], runtime: false},
       # {:poison, "~> 5.0", only: [:dev, :test], runtime: false},
       # {:jason, "~> 1.2", only: [:dev, :test], runtime: false},
